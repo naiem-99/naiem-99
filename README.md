@@ -14,16 +14,16 @@ I study cancer through multi-omics: single-cell and bulk transcriptomics, TCGA g
 
 ### Cancer biology research
 
-| Project | What it does | Methods |
+| Project | Title | Methods |
 | --- | --- | --- |
 | [ccRCC-scRNAseq-atlas-2026](https://github.com/naiem-99/ccRCC-scRNAseq-atlas-2026) | Exploration of tumor microenvironment heterogeneity of clear cell renal cell carcinoma | Seurat, inferCNV |
 | [IDH-mutant-LGG](https://github.com/naiem-99/IDH-mutant-LGG) | Spatially restricted niches and hypoxia-associated transcriptional plasticity in IDH-mutant glioma progression | R, TCGA |
 
 ### Infectious disease research
 
-| Project | What it does | Methods |
+| Project | Title | Methods |
 | --- | --- | --- |
-| [V.cholerae-Transcriptomics](https://github.com/naiem-99/V.cholerae-Transcriptomics) | Site-specific *V. cholerae* O1 gene expression in stool vs vomit | limma, PCA, KEGG pathway analysis |
+| [V.cholerae-Transcriptomics](https://github.com/naiem-99/V.cholerae-Transcriptomics) | Direct profiling of *Vibrio cholerae* gene expression during early human infection | limma, PCA, KEGG pathway analysis |
 | [Vibrio_Phages_Genomic_Characterization](https://github.com/naiem-99/Vibrio_Phages_Genomic_Characterization) | Specificity and genomic characterization of *V. cholerae* O1 and vibriophages isolated in 2024 | Comparative genomics |
 | [CRaTE-Study](https://github.com/naiem-99/CRaTE-Study) | Concordance of PCR-based assays within an evaluation of five commercial cholera rapid diagnostic tests | R, agreement statistics |
 
