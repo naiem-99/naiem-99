@@ -27,6 +27,12 @@ I study cancer through multi-omics: single-cell and bulk transcriptomics, TCGA g
 | [Vibrio_Phages_Genomic_Characterization](https://github.com/naiem-99/Vibrio_Phages_Genomic_Characterization) | Specificity and genomic characterization of *V. cholerae* O1 and vibriophages isolated in 2024 | Comparative genomics |
 | [CRaTE-Study](https://github.com/naiem-99/CRaTE-Study) | Concordance of PCR-based assays within an evaluation of five commercial cholera rapid diagnostic tests | R, agreement statistics |
 
+### Microbiome research
+
+| Project | Title | Methods |
+| --- | --- | --- |
+| [CAZ-Microbiome](https://github.com/naiem-99/CAZ-Microbiome) | Gut microbiome and *E. coli* strain dynamics in children given azithromycin or placebo (CAZ study) | phyloseq, vegan, LEfSe, StrainGE |
+
 ## Methods
 
 - **Cancer omics & bioinformatics:** R · Seurat · inferCNV · CellChat · Monocle3 · CellTypist · limma · maftools · ANNOVAR · KEGG pathway analysis · GEO · TCGA
